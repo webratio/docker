@@ -1,0 +1,34 @@
+---
+collections:
+  - name: amazon.aws
+    version: "=10.1.2"
+  - name: community.aws
+    version: "=10.0.0"
+  - name: azure.azcollection
+    version: "=3.12.0"
+  - name: community.docker
+    version: "=4.8.5"
+  - name: community.mysql
+    version: "=3.16.1"
+  - name: awx.awx
+    version: "=24.6.1"
+  - name: grafana.grafana
+    version: "=6.0.6"
+  - name: community.grafana
+    version: "=2.3.0"
+  - name: community.general
+    version: "=11.4.2"
+  - name: community.digitalocean
+    version: "=1.27.0"
+  - name: community.postgresql
+    version: "=4.2.0"
+  - name: ansible.posix
+    version: "=2.1.0"
+  - name: ansible.utils
+    version: "=6.0.0"
+  - name: community.crypto
+    version: "=3.0.5"
+  - name: community.azure
+    version: "=1.1.0"
+  - name: kubernetes.core
+    version: "=6.4.0"

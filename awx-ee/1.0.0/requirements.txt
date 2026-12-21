@@ -1,0 +1,9 @@
+ansible-sign==0.1.6
+boto3==1.45.5
+botocore==1.45.5
+docker==7.2.0
+jmespath==1.1.0
+kubernetes==36.0.0
+psycopg2-binary==2.9.13
+PyMySQL[rsa]==1.2.4
+receptorctl==1.6.11
